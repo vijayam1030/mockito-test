@@ -1,0 +1,13 @@
+com\learning\mockito\dto\ApiResponse.class
+com\learning\mockito\entity\Product.class
+com\learning\mockito\exception\ProductNotFoundException.class
+com\learning\mockito\repository\ProductRepositoryImpl.class
+com\learning\mockito\config\PersistenceConfig.class
+com\learning\mockito\controller\ProductController.class
+com\learning\mockito\service\PriceCalculationService.class
+com\learning\mockito\config\WebAppInitializer.class
+com\learning\mockito\service\ProductService.class
+com\learning\mockito\config\WebConfig.class
+com\learning\mockito\exception\InsufficientStockException.class
+com\learning\mockito\service\InventoryNotificationService.class
+com\learning\mockito\repository\ProductRepository.class
